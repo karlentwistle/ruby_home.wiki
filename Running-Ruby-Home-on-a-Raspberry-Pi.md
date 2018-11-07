@@ -31,7 +31,7 @@ rbenv global $(rbenv install -l | grep -v - | tail -1)
 rbenv rehash
 ```
 
-### Install ruby home
+### Install Ruby Home 
 
 ```sh
 gem install ruby_home
