@@ -7,7 +7,7 @@ sudo apt-get update
 
 ### Install dependencies
 ```sh
-sudo apt-get install autoconf bison build-essential libssl-dev libyaml-dev libreadline6 libreadline6-dev zlib1g zlib1g-dev git libavahi-compat-libdnssd-dev
+sudo apt-get install bison build-essential git libavahi-compat-libdnssd-dev libreadline6 libreadline6-dev libsodium-devlibssl-dev libyaml-dev zlib1g zlib1g-dev
 ```
 
 ### Install rbenv
