@@ -10,6 +10,17 @@ sudo apt-get update
 sudo apt-get install bison build-essential git libavahi-compat-libdnssd-dev libreadline6 libreadline6-dev libssl-dev libyaml-dev zlib1g zlib1g-dev
 ```
 
+### Install libsodium
+
+```sh
+wget https://download.libsodium.org/libsodium/releases/libsodium-1.0.16.tar.gz
+tar -zxvf libsodium-1.0.16.tar.gz
+cd libsodium-1.0.16
+./configure
+make && make check
+sudo make install
+```
+
 ### Install rbenv
 ```sh
 git clone https://github.com/sstephenson/rbenv.git ~/.rbenv
