@@ -7,7 +7,9 @@ sudo apt-get update
 
 ### Install dependencies
 ```sh
-sudo apt-get install bison build-essential git libavahi-compat-libdnssd-dev libreadline6 libreadline6-dev libssl-dev libyaml-dev zlib1g zlib1g-dev
+sudo apt-get install bison build-essential git \
+libavahi-compat-libdnssd-dev libreadline6 \
+libreadline6-dev libssl-dev libyaml-dev zlib1g zlib1g-dev
 ```
 
 ### Install libsodium
