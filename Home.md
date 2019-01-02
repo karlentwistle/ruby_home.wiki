@@ -1,1 +1,1 @@
-Welcome to the ruby_home wiki!
+* [Running Ruby Home on a Raspberry Pi](https://github.com/karlentwistle/ruby_home/wiki/Running-Ruby-Home-on-a-Raspberry-Pi)
