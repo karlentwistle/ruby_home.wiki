@@ -17,9 +17,9 @@ libreadline6-dev libssl-dev libyaml-dev zlib1g zlib1g-dev
 I couldn't get libsodium working when running `sudo apt-get install libsodium-dev` as recommended in the README. Instead I [built it from source](https://download.libsodium.org/doc/installation#compilation-on-unix-like-systems)
 
 ```sh
-wget https://download.libsodium.org/libsodium/releases/libsodium-1.0.16.tar.gz
-tar -zxvf libsodium-1.0.16.tar.gz
-cd libsodium-1.0.16
+wget https://download.libsodium.org/libsodium/releases/LATEST.tar.gz
+tar -zxvf LATEST.tar.gz
+cd libsodium-stable
 ./configure
 make && make check
 sudo make install
